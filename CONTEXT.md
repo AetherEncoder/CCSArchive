@@ -6,7 +6,7 @@ Background on the project. Read this first, then PROGRESS.md for current status.
 
 CCSArchive is a flashcard and quiz app that runs entirely in the browser. You make decks of cards, then study them with spaced repetition, browse them as flashcards, take quizzes or play a matching game. XP, levels, streaks and stats track progress.
 
-Feature summary: `README.md`. Detailed feature list: `FEATURES.md`. Backlog and rejected features: `SUGGESTIONS.md`.
+Feature summary: `README.md`. Detailed feature list: `FEATURES.md`. Product direction: `PRODUCT.md`. Design system: `DESIGN.md`. Backlog and rejected features: `SUGGESTIONS.md`. Assistant instructions: `AGENTS.md` (with `CLAUDE.md` pointing to it).
 
 ## Platform and stack
 
@@ -37,9 +37,9 @@ Feature summary: `README.md`. Detailed feature list: `FEATURES.md`. Backlog and 
 
 - Modeled on Supabase's look: neutral grays, hairline borders, flat surfaces, small radii, compact controls. One blue brand color (`--primary`) and an amber accent.
 - Fonts are Geist and Geist Mono. All colors, spacing and radii are tokens in `css/base/variables.css`.
-- Light and dark themes both have to be complete. The default theme is "system" (follows the OS); Settings can force light or dark (`data-theme` on `<html>`).
-- Has to work at phone width (swipe on flashcards, mobile navbar) and with the keyboard (shortcuts, `/` to search).
-- UI work uses the `impeccable` skill.
+- Light and dark themes both have to be complete. The default theme is "system" (follows the OS); Settings can force light or dark (`data-theme` on `<html>`). Dark tokens are mirrored in both `@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) }` and `:root[data-theme="dark"]` in `css/base/variables.css` — keep both blocks in sync.
+- Has to work at phone width (swipe on flashcards, mobile bottom tab bar) and with the keyboard (shortcuts, `/` to search).
+- UI work follows `DESIGN.md` and uses the `impeccable` skill.
 
 ## Gotchas
 

@@ -9,7 +9,7 @@ This is polish, not a redesign: the Supabase-style design in `css/base/variables
 Goal: polish CCSArchive's UI in the browser until a reviewer subagent scores it ≥90/100. Keep the existing design (colors, fonts, icons, layout patterns, navigation). Only fix spots where it hurts usability or looks bad.
 
 SETUP (once):
-- Read `css/base/variables.css` (the tokens are the source of truth) and the "Design" section of CONTEXT.md.
+- Read `DESIGN.md`, `css/base/variables.css` (the tokens are the source of truth), and the "Design" section of `CONTEXT.md`.
 - Serve the folder: `python -m http.server 5173` (in the background).
 - Browser: use Claude in Chrome or the built-in browser if one is connected. Otherwise write a throwaway Playwright script in the session scratchpad (`npx -y playwright install chromium` once). Never add Playwright or a `package.json` to the project.
 - Use a fresh browser profile/context, never the owner's: their real decks live in their browser's `localStorage`. Seed it by clicking the sample deck button on the empty dashboard (`[data-action="sample"]`), then add a few study reviews so the stats screens have data.
